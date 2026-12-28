@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Main Astra AI primary celestial star -->
+    <path
+        android:fillColor="#38BDF8"
+        android:pathData="M54,26 C54,43 43,54 26,54 C43,54 54,65 54,82 C54,65 65,54 82,54 C65,54 54,43 54,26 Z" />
+    <!-- Secondary diagonal accent rays -->
+    <path
+        android:fillColor="#818CF8"
+        android:pathData="M54,40 L57,51 L68,54 L57,57 L54,68 L51,57 L40,54 L51,51 Z" />
+    <!-- Brilliant luminous core -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,46 C54,51 51,54 46,54 C51,54 54,57 54,62 C54,57 57,54 62,54 C57,54 54,51 54,46 Z" />
+    <!-- Upper right companion star -->
+    <path
+        android:fillColor="#A78BFA"
+        android:pathData="M76,26 C76,32 72,35 67,35 C72,35 76,38 76,44 C76,38 79,35 85,35 C79,35 76,32 76,26 Z" />
+    <!-- Small lower left accent star -->
+    <path
+        android:fillColor="#67E8F9"
+        android:pathData="M34,68 C34,72 31,74 28,74 C31,74 34,76 34,80 C34,76 36,74 40,74 C36,74 34,72 34,68 Z" />
+</vector>
